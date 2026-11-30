@@ -1,0 +1,26 @@
+name: native_dialogue_dubbing
+title: Native dialogue dubbing
+description: Dub a generated video film so dialogue matches moving mouths, using native generation first and voice clones only for misread lines.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:1362871f-1e82-4c56-a906-2180c363468f
+  - message:33fc3094-8966-4914-bf4d-267d77673162
+  - message:assistant-msg-052d6417-3e2e-4d36-a9132ba192f
+  - message:1c7cc784-428c-4f5c-959b-3f4d37ef9d83
+  - message:6e76a498-6c39-414b-8936-4eac2274cf31
+  - message:973f246e-f459-49c6-b0d1-8e36e0a4e2c5
+  - message:187c477b-8209-4c6b-a484-9708ee9988f4
+  - message:68721aac-1f37-47f1-87f9-5291cc6d5eec
+  measurement:
+    proxy_metric_id: film_dubbing_rework_incidents
+    success_criterion: Zero delivered film segments in the window are corrected by the user for flat dubbing, mouths not moving, overlapping voices, or dialogue that does not fit its segment.
+    window_days: 21
+  needs_review: false
+  rationale: The 749 film v8 dubbing was rejected on three charges at once, flat parameter-table dubbing, mouths not moving, and a retreat call followed by the camera pushing toward the dragon. The user-supplied v9 route fixed them by generating dialogue natively first and cloning only misread lines, and v9 delivered with all 16 lines present and the MiniMax clone flow verified. No managed skill covers this method, and consolidation was reviewed at 12 active learned skills with no mergeable pair.
+  review_after: 2026-12-21T04:43:41.675588+00:00
+  reviewed_at: 2026-11-30T04:43:41.675588+00:00
+  run_id: sirun_127dfecd4e6d4c1da0a6afa1541fdf2c
