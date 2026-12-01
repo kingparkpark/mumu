@@ -1,7 +1,7 @@
 ---
 display_name: "CyberJ0605"
 summary: "GitHub作者，cinematic-video-prompt-engineer-skill 的作者；2026-11-25用户亲验其原生格式后判「准确度高出很多」并令采纳，2026-11-26用户指出此后多段实际并未调用该格式。"
-rank: "18"
+rank: 18
 updated: "2026-11-29"
 ---
 

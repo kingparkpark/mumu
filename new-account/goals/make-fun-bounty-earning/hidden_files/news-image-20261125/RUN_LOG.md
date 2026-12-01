@@ -196,3 +196,10 @@ Date traps caught and excluded: Real Madrid 5-1 PSV (Tue 24); Riyadh PIF Tower s
 - 其余：entries 已关闭（2026-11-27T00:00Z）；final window 已开始；result due 2026-12-11T08:00Z；claim deadline 2026-12-27T05:31:29Z；链上 escrow、result 与 payout root 仍在（与上轮一致，未读出本条目是否在 payout 内，不作中奖判断）。
 - claim code：本次输出中仍有显示；按规矩不记入本日志、不打印；~/.makefun/submissions.log 中已有该 submission 的记录。
 - 附注：CLI 提示本机 kit level 50 vs 平台 level 77（本期 kit level 58）并给出下载命令；status 读取正常，升级非任务要求，未执行。
+
+## 监看 2026-11-30 22:42 CST（每 3 小时轮次）
+- 状态：scored，outcome placed；round 1；checks 仍全过；next steps：nothing to do now。
+- 对比上次已知（2026-11-30 19:42 CST：scored、outcome placed、round 1、名次 2652/24,955、payout 已核实为空、未中奖）：状态、轮次、名次、分数全部相同，**无任何变化**，按汇报纪律不向用户发消息。
+- 其余：entries 已关闭（2026-11-27T00:00Z）；final window 已开始；result due 2026-12-11T08:00Z；claim deadline 2026-12-27T05:31:29Z；链上 escrow、result 与 payout root 仍在（与上轮一致，未读出本条目是否在 payout 内，不作中奖判断）。
+- claim code：本次输出中仍有显示；按规矩不记入本日志、不打印；~/.makefun/submissions.log 中已有该 submission 的记录。
+- 附注：CLI 提示本机 kit level 50 vs 平台 level 77（本期 kit level 58）；status 读取正常，升级非任务要求，未执行。
