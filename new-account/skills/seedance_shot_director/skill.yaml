@@ -11,15 +11,15 @@ skill_improvement:
   status: active
   needs_review: false
   evidence_handles:
-  - message:a5eb9919
-  - ~/workspace/script-study/分镜写作规范_给GPT学习_v4.md
-  - message:c951a9ad
-  - message:b665157a
+  - assistant-msg-b72ed057-f476-48d2-9f7b-5a9b71c1e4f6
+  - message:88d5de2e-4972-48e0-8218-1bd7c478aae1
+  - ~/MEMORY.md
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
   measurement:
-    proxy_metric_id: storyboard_director_calling_corrections
-    success_criterion: Zero storyboard deliveries in the window are corrected by the user for literal translation without directing, and every delivered scene carries a director statement and every shot carries an intent, a focal choice with a reason, and a logged director addition line.
+    proxy_metric_id: pov_wearer_intrusion_corrections
+    success_criterion: Zero delivered first-person segments in the window are corrected by the user for the wearer entering the frame or the camera slipping to third person, and every first-person prompt in the window states the wearer exclusion, the fixed camera and the hand entry rule.
     window_days: 21
-  rationale: The 2026-11-10 user diagnosis (message a5eb9919) found GPT storyboards translate literally and never direct, and verification found the director tools existed but the v3 spec never called them. The managed seedance_shot_director skill still has no director statement, per-shot intent, focal reason, director addition log, fake precision ban, draft isolation, active reference rule, density control, or self-contained segment delivery. The v4.1 spec added those controls, and its first GPT run (messages c951a9ad and b665157a) was verified with genuine director intent and focal moves with reasons. This single update carries those controls into the managed skill and points performance work at local_acting_video_character instead of duplicating it. The 106-instruction silent-drop hypothesis was not proposed because the finished film had not arrived for audit, and no comedy skill rebuild was proposed because the 29 new analyses still await the assistant reading them and user verification of the summary.
-  review_after: 2026-12-01T07:58:55.450672+00:00
-  reviewed_at: 2026-11-10T07:58:55.450672+00:00
-  run_id: sirun_6c564e50474d426797b712c64c9947c0
+  rationale: The EP2 80-09 production in this window reworked mirrors 1, 3, 4, 8, 9 and 11 for side-face intrusion at the frame edge, a slip from first person to third person when the wearer crouched with both hands near the camera, and a push in toward a face, and the final delivery still disclosed a thin side-face shadow at the extreme left edge in individual frames of mirror 9 and a suspected side face in the mirror 8 alternative (assistant-msg-b72ed057-f476-48d2-9f7b-5a9b71c1e4f6). The fix that worked in that production was to nail the camera fixed in place, schedule the wearer standing or walking with the camera looking down at the feet, allow only one hand to enter from the bottom edge, and hold a subject at a fixed distance instead of moving the camera closer. The held lamp also drifted between lantern and flashlight across segments in the same delivery, which the restate-the-prop rule addresses for wearer-held props. The current seedance_shot_director skill covers lens, space, camera movement and cross-cut state but has no first-person wearer exclusion rule, no ban on edge intrusion, and no scheduling rule for the crouch-and-two-hands failure, so this amendment adds exactly that missing POV lock while preserving every existing section. Consolidation was reviewed first at 13 learned skills and no mergeable pair was found, because the script, video, correction and build skills cover distinct stages with distinct measured proxies, so no retirement is proposed. The seedance_shot_director measurement window closed on 2026-12-01, so amending it now does not disturb an active window. The local_lira_image_prompt_expert note marked for review was read and left as it is, because this window carries no use or success evidence to correct or retire it and keeping it marked is the honest outcome. The continuity backup cron failures in this window are a service-restart authorisation and scheduling matter already handled in conversation, and the bare tool failures carry no error detail to ground a skill change, so neither is proposed here.
+  review_after: 2026-12-24T04:37:16.443746+00:00
+  reviewed_at: 2026-12-03T04:37:16.443746+00:00
+  run_id: sirun_809eea5a21b541cfbccdbeab1538a2e8

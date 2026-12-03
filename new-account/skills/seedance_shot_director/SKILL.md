@@ -86,6 +86,26 @@
 
 - Give each shot a visible trigger for any smile or laugh in the same shot, following the smile trigger rule in the acting skill.
 
+## Lock a first person camera
+
+- State in the prompt that the lens is the wearer eyes and the wearer never enters the frame.
+
+- Ban the wearer face, head, shoulder, back and side profile at every edge of the frame, including the left and right edges.
+
+- Keep the camera fixed in place for the whole segment and do not push in toward a face or a subject.
+
+- Schedule the wearer standing or walking when the wearer must act and speak, and keep the camera looking down at the feet and the ground ahead.
+
+- Allow only one hand to enter from the bottom edge to operate a held object, and keep the other hand out of the frame.
+
+- Avoid crouching with both hands close to the camera, because that scheduling pulls the lens out of the head into a third person view.
+
+- Restate the held prop type in every segment, such as lantern or flashlight, so the prop does not drift between segments.
+
+- Keep a subject who must stay in frame at a fixed distance with the camera nailed in place, instead of moving the camera closer to hold the composition.
+
+- Check the delivered segment frame by frame at the edges and reject any frame where a side face or a shoulder enters, even when the centre of the frame is correct.
+
 ## Carry state across cuts and deliver self contained segments
 
 - Carry costume, injuries, marks, weather, light direction and eye direction unchanged across every cut.
