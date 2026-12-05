@@ -54,7 +54,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **imagineVid** — `~/memory/people/imaginevid.md` — GitHub作者，Awesome-muse-video-prompts-and-skills 仓库的作者；2026-11-21用户令严格按其提示词简报模板做特种部队对土匪巷战片段，首条交用户判后被判“不行”并撤销，测试线已停。
 - **kgmkm** — `~/memory/people/kgmkm.md` — GitHub作者，muse-grok-x-search 技能的作者；用户2026-11-24令安装测试，因 X 搜索在普通账号下跑不起来，用户判“没有用”并令删除，技能已删。
 - **青木@AI电商** — `~/memory/people/qingmu-ai-dianshang.md` — 抖音AI电商账号，用户2026-11-01发来其50秒数字人直播作品作TikTok美区无人直播的效果参照，定调要比该效果更生动；无直接往来。
-- **津田尚克** — `~/memory/people/tsuda-naokatsu.md` — JOJO奇妙冒险导演，用户欣赏其导演戏剧张力；2026-12-03曾令用其导演风格做CG测试，后叫停该线。
+- **津田尚克** — `~/memory/people/tsuda-naokatsu.md` — JOJO奇妙冒险导演，用户欣赏其导演戏剧张力；2026-12-03曾用其风格做CG测试后叫停，2026-12-05用户再次提出同类测试，尚未开工。
 - **猫子柒** — `~/memory/people/mao-zi-qi.md` — 抖音AI猫短剧博主，用户2026-11-08深挖学习卡的44个对象之一；双猫冲突与无台词物理喜剧是其卡内结论，与猫事屋同路线。
 - **张离谱Dreams** — `~/memory/people/zhang-li-pu-dreams.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一；评论发动机（标题即征集令＋行动打卡链）是其卡内最强实证形态。
 - **柯铭** — `~/memory/people/ke-ming.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一；“死正经×荒谬对象”公式从狗迁移到昆虫仍打出全时段第一。
