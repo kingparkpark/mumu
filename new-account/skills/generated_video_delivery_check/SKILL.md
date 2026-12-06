@@ -6,6 +6,8 @@
 
 - List each character with costume, distinctive features, and scale relative to other characters and furniture.
 
+- For each locked character or creature, list its appearance zones from the reference image, one zone per body part or armor piece, so the check can compare zone by zone against the anchor and not only across frames.
+
 - List each prop with its count, position, and any state change it must or must not undergo.
 
 - List each contact point exactly, naming the body part, the target, and the final resting pose.
@@ -38,6 +40,10 @@
 
 - Compare the same character across sampled frames and flag any costume piece that appears, disappears, or changes color.
 
+- Compare each listed appearance zone against the reference image at full resolution in the sampled frames and flag any zone that drifts toward a generic model prior such as bare muscle instead of the locked armor or costume.
+
+- Do not pass a zone from a thumbnail or a downscaled frame, because a small frame cannot show armor plates, color blocks, or small flesh patches.
+
 - Compare the same prop across sampled frames and flag any count change that the script did not require.
 
 - Check scale and grounding in each sampled frame and flag any character that floats, stretches, or changes size relative to furniture.
@@ -47,6 +53,10 @@
 ## Judge each lock before you deliver
 
 - Pass the video only when every lock in your list matches in every sampled frame.
+
+- When a subagent or delegated check reported a pass, open its persistent report and spot check the appearance zones yourself at full resolution before you relay the pass, because a check that covered composition or action but not appearance cannot certify appearance.
+
+- Treat a delegated pass with no stated coverage as unchecked and check the missing zones yourself before delivery.
 
 - Label a video as a failed preview when any lock fails and list each failure with its timestamp.
 
@@ -71,6 +81,10 @@
 - Deliver the video together with its measured duration and resolution.
 
 - State the frame check result in one short line naming what passed or what failed.
+
+- List the appearance zones you compared against the reference image and state any zone you did not check.
+
+- State the coverage of any delegated check you relied on and name the zones you spot checked yourself.
 
 - State that the film was watched from start to end at full resolution and played through in real time.
 

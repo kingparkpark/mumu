@@ -1,7 +1,7 @@
 ---
 display_name: "dichenxiang"
 summary: "GitHub作者，muse-video-prompt技能包的作者；用户2026-11-11令学其方法，三条接缝与提示词规则已进EP1锁定执行标准。"
-rank: 16
+rank: 17
 updated: "2026-11-18"
 ---
 

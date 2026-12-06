@@ -1,7 +1,7 @@
 ---
 display_name: "CyberJ0605"
 summary: "GitHub作者，cinematic-video-prompt-engineer-skill 的作者；2026-11-25曾被采纳，但2026-12-04用户查流水账后纠正：当晚真正起效的是自有锁法栈，该skill仅平价吸收三件，不再当核心方法。"
-rank: 18
+rank: 19
 updated: "2026-12-04"
 ---
 

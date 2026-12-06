@@ -1,7 +1,7 @@
 ---
 display_name: "apimodels"
 summary: "GitHub作者，muse-video-prompts 仓库（205条提示词）的作者；其F4/G6优点整合的F4G6格式经N15–N27十三轮巷战调试，2026-11-22 N27被用户判“勉强算过”，14条提示词工艺已同步进EP2执行；2026-11-24该仓库又成为AI视频工作流空间提示词库的数据源。"
-rank: 17
+rank: 18
 updated: "2026-11-24"
 ---
 

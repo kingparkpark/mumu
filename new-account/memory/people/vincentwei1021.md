@@ -1,7 +1,7 @@
 ---
 display_name: "Vincentwei1021"
 summary: "GitHub作者，video-shotcraft 的作者；2026-11-25用户令用其方法重做EP3第九场第二段，v9牵引关系九版里第一次一眼可读，运镜三原理并入当晚的表演配方。"
-rank: 19
+rank: 20
 updated: "2026-11-25"
 ---
 

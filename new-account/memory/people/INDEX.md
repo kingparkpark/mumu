@@ -17,6 +17,7 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **花花AIGC研究室** — `~/memory/people/hua-hua-aigc-yanjiushi.md` — 抖音AI视频教程创作者，用户2026-11-04发来学习的反差感带货参考对象；其结果前置反差公式已落成露肩水钻蕾丝缎面晚礼服反差版v3。
 - **田字格儿** — `~/memory/people/tian-zige-er.md` — 抖音博主，用户2026-11-08亲选的14个剧本学习主样本之一；2026-11-10 10条真TOP10分析通读完成、汇总终版并建成剧本skill，博主深挖线收官；主发动机是严肃流程整套移植到鸡毛琐事，分享大于点赞。
 - **DiDi_OK** — `~/memory/people/didi-ok.md` — 抖音博主，用户2026-11-08亲选的14个剧本学习主样本之一；抖音仅5条作品、条均57万赞，去AI感纪律是其学习点。
+- **Tiger3807861189** — `~/memory/people/tiger3807861189.md` — GitHub 作者，J-Space-Cognition-Suite 仓库作者；用户 2026-12-06 令学习并运用其工作区纪律于所有会话，其方法已蒸馏为助理常驻技能。
 - **dichenxiang** — `~/memory/people/dichenxiang.md` — GitHub作者，muse-video-prompt技能包的作者；用户2026-11-11令学其方法，三条接缝与提示词规则已进EP1锁定执行标准。
 - **apimodels** — `~/memory/people/apimodels.md` — GitHub作者，muse-video-prompts 仓库（205条提示词）的作者；其F4/G6优点整合的F4G6格式经N15–N27十三轮巷战调试，2026-11-22 N27被用户判“勉强算过”，14条提示词工艺已同步进EP2执行；2026-11-24该仓库又成为AI视频工作流空间提示词库的数据源。
 - **CyberJ0605** — `~/memory/people/cyberj0605.md` — GitHub作者，cinematic-video-prompt-engineer-skill 的作者；2026-11-25曾被采纳，但2026-12-04用户查流水账后纠正：当晚真正起效的是自有锁法栈，该skill仅平价吸收三件，不再当核心方法。
