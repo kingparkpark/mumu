@@ -74,3 +74,5 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **疯狂小杨哥** — `~/memory/people/feng-kuang-xiao-yang-ge.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一（柯铭/疯狂小杨哥/祝晓晗/我是田姥姥组），深挖卡已回传；其整人量级已列入过期清单。
 - **祝晓晗** — `~/memory/people/zhu-xiao-han.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一（柯铭/疯狂小杨哥/祝晓晗/我是田姥姥组），深挖卡已回传。
 - **我是田姥姥** — `~/memory/people/wo-shi-tian-lao-lao.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一（柯铭/疯狂小杨哥/祝晓晗/我是田姥姥组），深挖卡已回传；无B站官方号，热门视频榜与评论为一手未覆盖。
+- **masonmosen** — `~/memory/people/masonmosen.md` — GitHub作者，muse-video-prompt-skill的作者；用户2026-12-07令学其方法评估破墙出生换人问题，结论为snapshot接续本通道不可用、人物描述逐字复用与正文零外观词规则冲突，未安装。
+- **Jonnyhlkw ("Jonny")** — `~/memory/people/jonnyhlkw.md` — X博主Jonny（@Jonnyhlkw），2026-11-26发20个开源神器清单帖；用户2026-12-07令评估是否有帮助，结论为代码渲染动效工种与本项目生成问题无交集，仅WhisperX等边角可能有用，未安装。
