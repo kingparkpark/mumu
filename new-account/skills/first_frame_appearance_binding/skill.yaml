@@ -1,0 +1,31 @@
+name: first_frame_appearance_binding
+title: First frame appearance binding for video prompts
+description: Bind a locked character or creature through a finished first frame and write video prompts with zero appearance words in the body, for flash mirrors and likeness critical segments.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:f36be472
+  - message:635e9b33
+  - message:5831e959
+  - message:075d0bba
+  - message:24d84a3f
+  - message:a49ddac0
+  - message:b5b8903f-b1a9-4270-8aa9-b1c582f49fdf
+  - message:e8e13528
+  - assistant-msg-23c05c97-d753-4058-94ca-76d1ec1fe078
+  - assistant-msg-ea3a19b6-3400-4fc2-96f0-74812e10c261
+  - assistant-msg-60423915-5395-47a7-80f9-6ccbd69090a2
+  - /home/hatch/workspace/custom-skills/video-production-standard/SKILL.md
+  - /home/hatch/workspace/custom-skills/generated_video_delivery_check/SKILL.md
+  measurement:
+    proxy_metric_id: first_frame_binding_appearance_corrections
+    success_criterion: Zero delivered inside-boundary segments in the window are corrected by the user for appearance drift after a first frame bound prompt, and every delivered inside-boundary segment report lists the fed images, the sampled frame facts, and states that likeness was judged by the user.
+    window_days: 21
+  needs_review: false
+  rationale: On 2026-12-06 the AB test found B version zero appearance feasible and tied video instability to over describing the character in the prompt (message:f36be472), the user canonised zero appearance words in the body and voided the earlier strong load rule (message:635e9b33), and three false held reports using an armor checklist were repudiated (message:24d84a3f, message:a49ddac0). Feeding a separate monster reference repeatedly materialised the subject and walked it toward the camera despite distance locks (assistant-msg-ea3a19b6-3400-4fc2-96f0-74812e10c261, assistant-msg-60423915-5395-47a7-80f9-6ccbd69090a2), while the user supplied finished first frame with verbatim prompt restored likeness (message:5831e959) and the synthetic composite first frame single feed produced the flash mirror the user called perfect (message:e8e13528, assistant-msg-23c05c97-d753-4058-94ca-76d1ec1fe078). The repair adds an explicit precedence boundary so the zero appearance rule applies only inside that first frame bound and user judged likeness scope, while video-production-standard appearance locks and generated_video_delivery_check zone comparison and pass rule govern unchanged outside that scope and whenever the user has not taken the likeness verdict. Skill searches for B version, synthetic streak and likeness reporting returned no covering skill, and seedance_shot_director and generated_video_delivery_check are inside their measurement windows to 2026-12-24 and 2026-12-27 so they are left alone. Consolidation was reviewed first at 13 active learned skills with no mergeable pair, because the script, video, correction and build skills cover distinct stages with distinct measured proxies, and the local_lira_image_prompt_expert note marked for review was read and left marked because this window carries no use evidence to correct or retire it. Dialogue timing starts at zero and push in redraw are generator side defects already measured by the delivery check, and bare tool and cron backup failures carry no detail to ground a further change, so neither is proposed here.
+  review_after: 2026-12-28T04:37:52.595119+00:00
+  reviewed_at: 2026-12-07T04:37:52.595119+00:00
+  run_id: sirun_da2a128a59d74653ab163e8687f526bd
