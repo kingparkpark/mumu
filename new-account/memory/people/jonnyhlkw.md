@@ -2,7 +2,7 @@
 display_name: "Jonnyhlkw"
 nickname: "Jonny"
 summary: "X博主Jonny（@Jonnyhlkw），2026-11-26发20个开源神器清单帖；用户2026-12-07令评估是否有帮助，结论为代码渲染动效工种与本项目生成问题无交集，仅WhisperX等边角可能有用，未安装。"
-rank: 74
+rank: 77
 updated: "2026-12-07"
 ---
 
