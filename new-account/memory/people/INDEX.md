@@ -19,11 +19,14 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **DiDi_OK** — `~/memory/people/didi-ok.md` — 抖音博主，用户2026-11-08亲选的14个剧本学习主样本之一；抖音仅5条作品、条均57万赞，去AI感纪律是其学习点。
 - **Tiger3807861189** — `~/memory/people/tiger3807861189.md` — GitHub 作者，J-Space-Cognition-Suite 仓库作者；用户 2026-12-06 令学习并运用其工作区纪律于所有会话，其方法已蒸馏为助理常驻技能。
 - **dichenxiang** — `~/memory/people/dichenxiang.md` — GitHub作者，muse-video-prompt技能包的作者；用户2026-11-11令学其方法，三条接缝与提示词规则已进EP1锁定执行标准。
-- **apimodels** — `~/memory/people/apimodels.md` — GitHub作者，muse-video-prompts 仓库（205条提示词）的作者；其F4/G6优点整合的F4G6格式经N15–N27十三轮巷战调试，2026-11-22 N27被用户判“勉强算过”，14条提示词工艺已同步进EP2执行；2026-11-24该仓库又成为AI视频工作流空间提示词库的数据源。
-- **CyberJ0605** — `~/memory/people/cyberj0605.md` — GitHub作者，cinematic-video-prompt-engineer-skill 的作者；2026-11-25曾被采纳，但2026-12-04用户查流水账后纠正：当晚真正起效的是自有锁法栈，该skill仅平价吸收三件，不再当核心方法。
+- **apimodels** — `~/memory/people/apimodels.md` — GitHub作者，muse-video-prompts仓库（205条提示词）的作者；其F4/G6整合格式经N15–N27调试后「勉强算过」，2026-11-24成为工作流空间提示词库数据源，2026-12-07重查未见新件。
+- **CyberJ0605** — `~/memory/people/cyberj0605.md` — GitHub作者，cinematic-video-prompt-engineer-skill 的作者；2026-11-25曾被采纳，2026-12-04纠正为自有锁法栈核心、该skill仅平价吸收三件，2026-12-07用户令限定重学其表演与镜头语言两块，不引入其格式。
 - **Vincentwei1021** — `~/memory/people/vincentwei1021.md` — GitHub作者，video-shotcraft 的作者；2026-11-25用户令用其方法重做EP3第九场第二段，v9牵引关系九版里第一次一眼可读，运镜三原理并入当晚的表演配方。
+- **LuoJiangYong** — `~/memory/people/luojiangyong.md` — GitHub作者，muse-video-skill前期策划引擎的作者；2026-11-18试验片曾评「算准确了不少」，2026-11-19被撤销、2026-11-20搁置，2026-12-07重学其六段式仅作g24b测试骨架，未安装、未复活为技能。
+- **masonmosen** — `~/memory/people/masonmosen.md` — GitHub作者，muse-video-prompt-skill的作者；用户2026-12-07两次令学其方法，强约束单独成段等三点被借入g24三版测试但未攻破丢掷核心问题，未安装。
+- **sonlovinbot-team** — `~/memory/people/sonlovinbot-team.md` — GitHub作者，Muse-animated-short-film仓库的作者；用户2026-12-07令学习其FIRST FRAME/PROCESS/LAST FRAME结构，g24c测试借用后未攻破丢掷核心问题，未安装。
+- **CryptoYuyyy02** — `~/memory/people/cryptoyuyyy02.md` — GitHub作者，stickman-video-director仓库的作者；用户2026-12-07令学习其预备→动作→后果→反应与抓握状态写法，g24b测试借用后未攻破丢掷核心问题，未安装。
 - **dacnay816y62-hub** — `~/memory/people/dacnay816y62-hub.md` — GitHub作者，cinema-dna-21x9x3 视频提示词 skill 的作者；2026-11-21纯 skill A版10秒巷战v2/v6被用户驳回后，八轮基线测试闭环、归因账定稿，C3/C4整片逻辑仍未过关，是否采纳仍未裁定。
-- **LuoJiangYong** — `~/memory/people/luojiangyong.md` — GitHub作者，muse-video-skill前期策划引擎的作者；2026-11-18其编译提示词生成的30秒试验片用户评「算准确了不少」，策划层有用，但2026-11-19用户裁定撤销该skill、改用自备导演skill，隔离目录保留；2026-11-20用户令EP2只按三份指定文件执行，其借用亦暂时搁置、不再引用。
 - **HeyChengC** — `~/memory/people/heychengc.md` — GitHub作者，vibe-knowledge-film skill的作者；用户2026-11-15发链接令试用结合，其讲解设计法已用于审计《一口泡面》，出片引擎与狼人线冲突未采用。
 - **刘大悦er** — `~/memory/people/liu-dayue-er.md` — 抖音博主，用户2026-11-08亲选的14个剧本学习主样本之一；2026-11-09通读总结为偷换概念三级放大，2022年90秒家庭短剧为点赞效率峰值，抖音288条作品。
 - **甜蜜老张** — `~/memory/people/tianmi-lao-zhang.md` — 抖音博主，用户2026-11-08亲选的14个剧本学习主样本之一；2026-11-09逐帧通读108/108已完成，学到权威逐格掉电＋照做但做错、商单即剧情等手法，抖音515条作品。
@@ -74,5 +77,5 @@ Every page under `~/memory/people/`, closest to the user first. Rendered by the 
 - **疯狂小杨哥** — `~/memory/people/feng-kuang-xiao-yang-ge.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一（柯铭/疯狂小杨哥/祝晓晗/我是田姥姥组），深挖卡已回传；其整人量级已列入过期清单。
 - **祝晓晗** — `~/memory/people/zhu-xiao-han.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一（柯铭/疯狂小杨哥/祝晓晗/我是田姥姥组），深挖卡已回传。
 - **我是田姥姥** — `~/memory/people/wo-shi-tian-lao-lao.md` — 搞笑博主，用户2026-11-08深挖学习卡的44个对象之一（柯铭/疯狂小杨哥/祝晓晗/我是田姥姥组），深挖卡已回传；无B站官方号，热门视频榜与评论为一手未覆盖。
-- **masonmosen** — `~/memory/people/masonmosen.md` — GitHub作者，muse-video-prompt-skill的作者；用户2026-12-07令学其方法评估破墙出生换人问题，结论为snapshot接续本通道不可用、人物描述逐字复用与正文零外观词规则冲突，未安装。
+- **threerocks** — `~/memory/people/threerocks.md` — GitHub作者，sweety-handdraw-video仓库的作者；用户2026-12-07令学习，助理评估为手绘口播本地管线、与写实动作戏无交集，未用于g24测试、未安装。
 - **Jonnyhlkw ("Jonny")** — `~/memory/people/jonnyhlkw.md` — X博主Jonny（@Jonnyhlkw），2026-11-26发20个开源神器清单帖；用户2026-12-07令评估是否有帮助，结论为代码渲染动效工种与本项目生成问题无交集，仅WhisperX等边角可能有用，未安装。
